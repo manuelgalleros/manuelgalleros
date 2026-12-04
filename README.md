@@ -21,6 +21,6 @@ I'm a 4th year BSIT student at Capitol University with a passion for technology 
 ![](https://github-contributor-stats.vercel.app/api?username=manuelgalleros&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=manuelgalleros&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Manuel Galleros profile views](https://u8views.com/api/v1/github/profiles/147798405/views/day-week-month-total-count.svg)](https://u8views.com/github/manuelgalleros)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
