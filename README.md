@@ -17,9 +17,6 @@ I'm a 4th year BSIT student at Capitol University with a passion for technology 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=manuelgalleros&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 ---
 [![Manuel Galleros profile views](https://u8views.com/api/v1/github/profiles/147798405/views/day-week-month-total-count.svg)](https://u8views.com/github/manuelgalleros)
 
